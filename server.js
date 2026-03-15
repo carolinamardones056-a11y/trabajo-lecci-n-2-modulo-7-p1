@@ -18,8 +18,8 @@ app.use(express.static('public'));
 const pool = new Pool({
     user: 'postgres',
     host: 'localhost',
-    database: 'postgres', 
-    password: 'admin', 
+    database: 'db_nodejs', 
+    password: '112233', 
     port: 5432,
 });
 
@@ -147,6 +147,6 @@ app.delete('/clientes/:rut', async (req, res) => {
 
 
 app.listen(port, () => {
-    console.log(`🚀 Servidor ejecutándose en: http:
-    console.log(`Abre tu navegador y entra a: http:
+    console.log(`🚀 Servidor ejecutándose en: http://localhost:${port}`);
+    console.log(`Abre tu navegador y entra a: http://localhost:${port} para ver la interfaz.`);
 });
